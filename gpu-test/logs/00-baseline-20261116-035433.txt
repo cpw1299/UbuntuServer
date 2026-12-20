@@ -1,0 +1,164 @@
+=== 采集时间 ===
+2026-11-16T03:54:33+00:00
+
+=== 系统 ===
+Ubuntu 26.04.1 LTS  kernel=7.0.0-38-generic
+BIOS: P3.90 10/01/2025
+BOARD: ASRock B550M-ITX/ac
+cmdline: BOOT_IMAGE=/vmlinuz-7.0.0-38-generic root=/dev/mapper/vg-lv_root ro crashkernel=2G-4G:320M,4G-32G:512M,32G-64G:1024M,64G-128G:2048M,128G-:4096M
+
+=== lspci -D -nn（完整，供 diff）===
+0000:00:00.0 Host bridge [0600]: Advanced Micro Devices, Inc. [AMD] Renoir/Cezanne Root Complex [1022:1630]
+0000:00:01.0 Host bridge [0600]: Advanced Micro Devices, Inc. [AMD] Renoir PCIe Dummy Host Bridge [1022:1632]
+0000:00:02.0 Host bridge [0600]: Advanced Micro Devices, Inc. [AMD] Renoir PCIe Dummy Host Bridge [1022:1632]
+0000:00:02.1 PCI bridge [0604]: Advanced Micro Devices, Inc. [AMD] Renoir/Cezanne PCIe GPP Bridge [1022:1634]
+0000:00:02.2 PCI bridge [0604]: Advanced Micro Devices, Inc. [AMD] Renoir/Cezanne PCIe GPP Bridge [1022:1634]
+0000:00:08.0 Host bridge [0600]: Advanced Micro Devices, Inc. [AMD] Renoir PCIe Dummy Host Bridge [1022:1632]
+0000:00:08.1 PCI bridge [0604]: Advanced Micro Devices, Inc. [AMD] Renoir Internal PCIe GPP Bridge to Bus [1022:1635]
+0000:00:14.0 SMBus [0c05]: Advanced Micro Devices, Inc. [AMD] FCH SMBus Controller [1022:790b] (rev 51)
+0000:00:14.3 ISA bridge [0601]: Advanced Micro Devices, Inc. [AMD] FCH LPC Bridge [1022:790e] (rev 51)
+0000:00:18.0 Host bridge [0600]: Advanced Micro Devices, Inc. [AMD] Cezanne Data Fabric; Function 0 [1022:166a]
+0000:00:18.1 Host bridge [0600]: Advanced Micro Devices, Inc. [AMD] Cezanne Data Fabric; Function 1 [1022:166b]
+0000:00:18.2 Host bridge [0600]: Advanced Micro Devices, Inc. [AMD] Cezanne Data Fabric; Function 2 [1022:166c]
+0000:00:18.3 Host bridge [0600]: Advanced Micro Devices, Inc. [AMD] Cezanne Data Fabric; Function 3 [1022:166d]
+0000:00:18.4 Host bridge [0600]: Advanced Micro Devices, Inc. [AMD] Cezanne Data Fabric; Function 4 [1022:166e]
+0000:00:18.5 Host bridge [0600]: Advanced Micro Devices, Inc. [AMD] Cezanne Data Fabric; Function 5 [1022:166f]
+0000:00:18.6 Host bridge [0600]: Advanced Micro Devices, Inc. [AMD] Cezanne Data Fabric; Function 6 [1022:1670]
+0000:00:18.7 Host bridge [0600]: Advanced Micro Devices, Inc. [AMD] Cezanne Data Fabric; Function 7 [1022:1671]
+0000:01:00.0 USB controller [0c03]: Advanced Micro Devices, Inc. [AMD] 500 Series Chipset USB 3.1 XHCI Controller [1022:43ee]
+0000:01:00.1 SATA controller [0106]: Advanced Micro Devices, Inc. [AMD] 500 Series Chipset SATA Controller [1022:43eb]
+0000:01:00.2 PCI bridge [0604]: Advanced Micro Devices, Inc. [AMD] 500 Series Chipset Switch Upstream Port [1022:43e9]
+0000:02:00.0 PCI bridge [0604]: Advanced Micro Devices, Inc. [AMD] 500 Series Chipset Switch Downstream Port [1022:43ea]
+0000:02:01.0 PCI bridge [0604]: Advanced Micro Devices, Inc. [AMD] 500 Series Chipset Switch Downstream Port [1022:43ea]
+0000:03:00.0 Ethernet controller [0200]: Realtek Semiconductor Co., Ltd. RTL8111/8168/8211/8411 PCI Express Gigabit Ethernet Controller [10ec:8168] (rev 15)
+0000:04:00.0 Network controller [0280]: Intel Corporation Dual Band Wireless-AC 3168NGW [Stone Peak] [8086:24fb] (rev 10)
+0000:05:00.0 Non-Volatile memory controller [0108]: Sandisk Corp SanDisk Ultra 3D / WD Blue SN570 NVMe SSD (DRAM-less) [15b7:501a]
+0000:06:00.0 VGA compatible controller [0300]: Advanced Micro Devices, Inc. [AMD/ATI] Cezanne [Radeon Vega Series / Radeon Vega Mobile Series] [1002:1638] (rev c9)
+0000:06:00.1 Audio device [0403]: Advanced Micro Devices, Inc. [AMD/ATI] Renoir/Cezanne HDMI/DP Audio Controller [1002:1637]
+0000:06:00.2 Encryption controller [1080]: Advanced Micro Devices, Inc. [AMD] Raven/Raven2/FireFlight/Renoir/Cezanne Platform Security Processor [1022:15df]
+0000:06:00.3 USB controller [0c03]: Advanced Micro Devices, Inc. [AMD] Renoir/Cezanne USB 3.1 [1022:1639]
+0000:06:00.4 USB controller [0c03]: Advanced Micro Devices, Inc. [AMD] Renoir/Cezanne USB 3.1 [1022:1639]
+0000:06:00.6 Audio device [0403]: Advanced Micro Devices, Inc. [AMD] Ryzen HD Audio Controller [1022:15e3]
+
+=== lspci 拓扑 ===
+-[0000:00]-+-00.0  Advanced Micro Devices, Inc. [AMD] Renoir/Cezanne Root Complex
+           +-01.0  Advanced Micro Devices, Inc. [AMD] Renoir PCIe Dummy Host Bridge
+           +-02.0  Advanced Micro Devices, Inc. [AMD] Renoir PCIe Dummy Host Bridge
+           +-02.1-[01-04]--+-00.0  Advanced Micro Devices, Inc. [AMD] 500 Series Chipset USB 3.1 XHCI Controller
+           |               +-00.1  Advanced Micro Devices, Inc. [AMD] 500 Series Chipset SATA Controller
+           |               \-00.2-[02-04]--+-00.0-[03]----00.0  Realtek Semiconductor Co., Ltd. RTL8111/8168/8211/8411 PCI Express Gigabit Ethernet Controller
+           |                               \-01.0-[04]----00.0  Intel Corporation Dual Band Wireless-AC 3168NGW [Stone Peak]
+           +-02.2-[05]----00.0  Sandisk Corp SanDisk Ultra 3D / WD Blue SN570 NVMe SSD (DRAM-less)
+           +-08.0  Advanced Micro Devices, Inc. [AMD] Renoir PCIe Dummy Host Bridge
+           +-08.1-[06]--+-00.0  Advanced Micro Devices, Inc. [AMD/ATI] Cezanne [Radeon Vega Series / Radeon Vega Mobile Series]
+           |            +-00.1  Advanced Micro Devices, Inc. [AMD/ATI] Renoir/Cezanne HDMI/DP Audio Controller
+           |            +-00.2  Advanced Micro Devices, Inc. [AMD] Raven/Raven2/FireFlight/Renoir/Cezanne Platform Security Processor
+           |            +-00.3  Advanced Micro Devices, Inc. [AMD] Renoir/Cezanne USB 3.1
+           |            +-00.4  Advanced Micro Devices, Inc. [AMD] Renoir/Cezanne USB 3.1
+           |            \-00.6  Advanced Micro Devices, Inc. [AMD] Ryzen HD Audio Controller
+           +-14.0  Advanced Micro Devices, Inc. [AMD] FCH SMBus Controller
+           +-14.3  Advanced Micro Devices, Inc. [AMD] FCH LPC Bridge
+           +-18.0  Advanced Micro Devices, Inc. [AMD] Cezanne Data Fabric; Function 0
+           +-18.1  Advanced Micro Devices, Inc. [AMD] Cezanne Data Fabric; Function 1
+           +-18.2  Advanced Micro Devices, Inc. [AMD] Cezanne Data Fabric; Function 2
+           +-18.3  Advanced Micro Devices, Inc. [AMD] Cezanne Data Fabric; Function 3
+           +-18.4  Advanced Micro Devices, Inc. [AMD] Cezanne Data Fabric; Function 4
+           +-18.5  Advanced Micro Devices, Inc. [AMD] Cezanne Data Fabric; Function 5
+           +-18.6  Advanced Micro Devices, Inc. [AMD] Cezanne Data Fabric; Function 6
+           \-18.7  Advanced Micro Devices, Inc. [AMD] Cezanne Data Fabric; Function 7
+
+=== PCIe 根端口 / 链路能力 ===
+
+=== DRM / GPU ===
+  total 0
+  lrwxrwxrwx 1 root root    0 Oct 26 02:55 card1 -> ../../devices/pci0000:00/0000:00:08.1/0000:06:00.0/drm/card1
+  lrwxrwxrwx 1 root root    0 Oct 26 02:55 card1-DP-1 -> ../../devices/pci0000:00/0000:00:08.1/0000:06:00.0/drm/card1/card1-DP-1
+  lrwxrwxrwx 1 root root    0 Oct 26 02:55 card1-DP-2 -> ../../devices/pci0000:00/0000:00:08.1/0000:06:00.0/drm/card1/card1-DP-2
+  lrwxrwxrwx 1 root root    0 Oct 26 02:55 card1-HDMI-A-1 -> ../../devices/pci0000:00/0000:00:08.1/0000:06:00.0/drm/card1/card1-HDMI-A-1
+  lrwxrwxrwx 1 root root    0 Oct 26 02:55 renderD128 -> ../../devices/pci0000:00/0000:00:08.1/0000:06:00.0/drm/renderD128
+  -r--r--r-- 1 root root 4096 Nov 16 02:16 version
+-- card1
+   bdf      : 0000:06:00.0
+   vendor:dev: 0x1002:0x1638
+   driver   : amdgpu
+   vram     : 536870912
+   card1-DP-1: disconnected
+   card1-DP-2: disconnected
+   card1-HDMI-A-1: disconnected
+
+=== hwmon ===
+/sys/class/hwmon/hwmon0 nvme
+/sys/class/hwmon/hwmon1 k10temp
+/sys/class/hwmon/hwmon2 iwlwifi_1_0
+/sys/class/hwmon/hwmon3 amdgpu
+
+=== sensors ===
+iwlwifi_1_0-virtual-0
+Adapter: Virtual device
+temp1:        +40.0°C  
+
+nvme-pci-0500
+Adapter: PCI adapter
+Composite:    +41.9°C  (low  =  -5.2°C, high = +79.8°C)
+                       (crit = +84.8°C)
+
+amdgpu-pci-0600
+Adapter: PCI adapter
+vddgfx:      887.00 mV 
+vddnb:       999.00 mV 
+edge:         +44.0°C  
+PPT:           4.00 W  
+sclk:         400 MHz 
+
+k10temp-pci-00c3
+Adapter: PCI adapter
+Tctl:         +55.6°C  
+
+
+=== 内存/磁盘 ===
+               total        used        free      shared  buff/cache   available
+内存：          30Gi       9.0Gi       1.0Gi       253Mi        20Gi        21Gi
+交换：          63Gi        52Mi        63Gi
+
+文件系统                大小  已用  可用 已用% 挂载点
+/dev/mapper/vg-lv_root  196G   24G  162G   13% /
+/dev/mapper/vg-lv_home  196G  5.3G  181G    3% /home
+/dev/mapper/vg-lv_data   49G  2.1M   46G    1% /data
+/dev/nvme0n1p2          2.0G  144M  1.7G    8% /boot
+
+=== 显示/桌面会话 ===
+1731 /usr/sbin/xrdp-sesman --nodaemon
+3978 /usr/sbin/xrdp --nodaemon
+3982 /usr/sbin/lightdm
+341673 /usr/lib/xorg/Xorg -core :0 -seat seat0 -auth /var/run/lightdm/root/:0 -nolisten tcp vt7 -novtswitch
+342545 lightdm --session-child 12 24
+342638 xfce4-session
+1157701 sudo -u lightdm -- env XDG_RUNTIME_DIR=/run/user/105 DISPLAY=:2 XAUTHORITY=/var/lib/lightdm/.Xauthority HOME=/var/lib/lightdm TERM=xterm-256color /usr/share/rustdesk/rustdesk --server
+2226391 /usr/lib/xorg/Xorg -core :2 -seat seat0 -auth /var/run/lightdm/root/:2 -nolisten tcp vt8 -novtswitch
+
+=== Vulkan ===
+	apiVersion         = 1.4.335
+	deviceName         = AMD Radeon Graphics (RADV RENOIR)
+	driverName         = radv
+	apiVersion         = 1.4.335
+	deviceName         = llvmpipe (LLVM 21.1.8, 256 bits)
+	driverName         = llvmpipe
+
+=== OpenCL ===
+Platform #0: AMD Accelerated Parallel Processing
+ `-- Device #0: gfx90c:xnack+
+
+=== ROCm（若已装）===
+  Marketing Name:          AMD Ryzen 5 5600G with Radeon Graphics
+  Name:                    gfx90c                             
+  Marketing Name:          AMD Radeon Graphics                
+      Name:                    amdgcn-amd-amdhsa--gfx90c:xnack+   
+      Name:                    amdgcn-amd-amdhsa--gfx9-generic:xnack+
+
+
+===================================== ROCm System Management Interface =====================================
+========================================== Concise Hardware Info ===========================================
+GPU  NODE  DID     GUID   GFX VER  GFX RAS  SDMA RAS  UMC RAS  VBIOS           BUS           PARTITION ID  
+0    1     0x1638  48266  gfx90c   N/A      N/A       N/A      13-CEZANNE-019  0000:06:00.0  0             
+============================================================================================================
+=========================================== End of ROCm SMI Log ============================================

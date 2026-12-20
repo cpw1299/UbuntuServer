@@ -1,0 +1,1503 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: budgie-desktop 10.10\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Generator: hand-written zh_CN catalog for Y7000 home server\n"
+
+msgid "\"Add\" button visibility"
+msgstr "显示“添加”按钮"
+
+msgid "%H:%M:%S %d.%m.%Y"
+msgstr "%H:%M:%S %d.%m.%Y"
+
+msgid "%s / %s: Time remaining: %s"
+msgstr "%s / %s：剩余时间 %s"
+
+msgid "0.5x"
+msgstr "0.5×"
+
+msgid "0.75x"
+msgstr "0.75×"
+
+msgid "1.0x"
+msgstr "1.0×"
+
+msgid "1.5x"
+msgstr "1.5×"
+
+msgid "2.0x"
+msgstr "2.0×"
+
+msgid "<b>File name</b>: %s"
+msgstr "<b>文件名</b>：%s"
+
+msgid "<b>Filename</b>: %s"
+msgstr "<b>文件名</b>：%s"
+
+msgid "<b>From</b>: %s"
+msgstr "<b>来自</b>：%s"
+
+msgid "<b>No devices found</b>"
+msgstr "<b>未找到设备</b>"
+
+msgid "<b>To</b>: %s"
+msgstr "<b>发送给</b>：%s"
+
+msgid "<b>Transfer rate:</b> %s / s"
+msgstr "<b>传输速率：</b>%s / 秒"
+
+msgid "A button that toggles visibility of the desktop."
+msgstr "一个用于显示/隐藏桌面的按钮。"
+
+msgid "A configurable application task list."
+msgstr "可配置的应用程序任务列表。"
+
+msgid "A digital clock with a customizable format."
+msgstr "可自定义格式的数字时钟。"
+
+msgid "A simple calendar with a month view, using the built-in Gtk.Calendar widget. The calendar shows the current date by default."
+msgstr "使用内置 Gtk.Calendar 控件的月视图简单日历，默认显示当前日期。"
+
+msgid "A view for system resource usage in bar graph form. Includes CPU, RAM, and Swap usage by default."
+msgstr "以柱状图显示系统资源占用的视图，默认包含 CPU、内存和交换分区占用。"
+
+msgid "Accept"
+msgstr "接受"
+
+msgid "Accessories"
+msgstr "附件"
+
+msgid "Action:"
+msgstr "操作："
+
+msgid "Active Mounts"
+msgstr "已挂载卷"
+
+msgid "Add"
+msgstr "添加"
+
+msgid "Add Application"
+msgstr "添加应用程序"
+
+msgid "Add Command"
+msgstr "添加命令"
+
+msgid "Add a shortcut to the Trash directory on the desktop."
+msgstr "在桌面上添加“回收站”快捷方式。"
+
+msgid "Add a shortcut to your home directory on the desktop."
+msgstr "在桌面上添加主目录快捷方式。"
+
+msgid "Add applet"
+msgstr "添加小程序"
+
+msgid "Add widget"
+msgstr "添加小部件"
+
+msgid "Adds a decorative drop-shadow, ideal for opaque panels"
+msgstr "添加装饰性投影，适合不透明面板"
+
+msgid "Adds a hint to the panel so that each of the panel's three main areas may be themed differently."
+msgstr "为面板提供提示，使面板的三个主要区域可分别使用不同主题。"
+
+msgid "Adjustable spacer to put between other applets."
+msgstr "可调节的间隔器，用于分隔其他小程序。"
+
+msgid "Airplane mode is on."
+msgstr "飞行模式已开启。"
+
+msgid "All"
+msgstr "全部"
+
+msgid "All tabs will be displayed in tab switcher regardless of the workspace in use."
+msgstr "无论当前使用哪个工作区，标签切换器都显示所有标签。"
+
+msgid "Allow Volume Overdrive"
+msgstr "允许音量增益"
+
+msgid "Allows adjustment of audio input volume, and displays a list of available audio input devices."
+msgstr "可调节音频输入音量，并显示可用的音频输入设备列表。"
+
+msgid "Allows global and per-app audio output volume control, and displays a list of available audio output devices."
+msgstr "可全局及按应用调节音频输出音量，并显示可用的音频输出设备列表。"
+
+msgid "Always"
+msgstr "总是"
+
+msgid "Always expand places"
+msgstr "总是展开位置"
+
+msgid "Always show"
+msgstr "总是显示"
+
+msgid "An application task list with icons and labels."
+msgstr "带图标和标签的应用程序任务列表。"
+
+msgid "An entry with that title already exists"
+msgstr "已存在相同标题的条目"
+
+msgid "An unknown error occurred while attempting to mount this volume"
+msgstr "尝试挂载此卷时发生未知错误"
+
+msgid "Animations"
+msgstr "动画"
+
+msgid "Antialiasing"
+msgstr "抗锯齿"
+
+msgid "Any file"
+msgstr "任意文件"
+
+msgid "Appearance"
+msgstr "外观"
+
+msgid "Applet Settings"
+msgstr "小程序设置"
+
+msgid "Applets"
+msgstr "小程序"
+
+msgid "Applications"
+msgstr "应用程序"
+
+msgid "Apps"
+msgstr "应用"
+
+msgid "Are you sure you want to end your session?"
+msgstr "确定要结束当前会话吗？"
+
+msgid "Authenticate"
+msgstr "验证"
+
+msgid "Authentication Required"
+msgstr "需要验证"
+
+msgid "Authentication failed"
+msgstr "验证失败"
+
+msgid "Authentication is required"
+msgstr "需要验证"
+
+msgid "Automatic"
+msgstr "自动"
+
+msgid "Automatic tiling"
+msgstr "自动平铺"
+
+msgid "Automatically hide"
+msgstr "自动隐藏"
+
+msgid "Autostart"
+msgstr "自启动"
+
+msgid "Autostart apps"
+msgstr "自启动应用"
+
+msgid "Available Devices"
+msgstr "可用设备"
+
+msgid "Balanced"
+msgstr "均衡"
+
+msgid "Battery charging"
+msgstr "电池充电中"
+
+msgid "Battery fully charged."
+msgstr "电池已充满。"
+
+msgid "Battery remaining"
+msgstr "电池剩余"
+
+msgid "Bluetooth"
+msgstr "蓝牙"
+
+msgid "Bluetooth File Transfer"
+msgstr "蓝牙文件传输"
+
+msgid "Bluetooth Settings"
+msgstr "蓝牙设置"
+
+msgid "Bluetooth is disabled while airplane mode is on."
+msgstr "飞行模式开启时蓝牙不可用。"
+
+msgid "Bottom"
+msgstr "底部"
+
+msgid "Bottom Dock"
+msgstr "底部 Dock"
+
+msgid "Bottom Left"
+msgstr "左下"
+
+msgid "Bottom Panel"
+msgstr "底部面板"
+
+msgid "Bottom Right"
+msgstr "右下"
+
+msgid "Brightness Level"
+msgstr "亮度"
+
+msgid "Budgie Desktop"
+msgstr "Budgie 桌面"
+
+msgid "Budgie Desktop (magpie)"
+msgstr "Budgie 桌面（magpie）"
+
+msgid "Budgie Desktop Settings"
+msgstr "Budgie 桌面设置"
+
+msgid "Budgie Panel"
+msgstr "Budgie 面板"
+
+msgid "Budgie Screenshot"
+msgstr "Budgie 截图"
+
+msgid "Budgie screenshot app"
+msgstr "Budgie 截图工具"
+
+msgid "Built-in"
+msgstr "内置"
+
+msgid "Built-in theme"
+msgstr "内置主题"
+
+msgid "Button layout"
+msgstr "按钮布局"
+
+msgid "CPU"
+msgstr "CPU"
+
+msgid "Caffeine Mode"
+msgstr "防休眠模式"
+
+msgid "Calendar"
+msgstr "日历"
+
+msgid "Cancel"
+msgstr "取消"
+
+msgid "Cancel Copy"
+msgstr "取消复制"
+
+msgid "Cancel screenshot"
+msgstr "取消截图"
+
+msgid "Caps Lock is off"
+msgstr "大写锁定已关闭"
+
+msgid "Caps Lock is on"
+msgstr "大写锁定已开启"
+
+msgid "Caps lock is active"
+msgstr "大写锁定已生效"
+
+msgid "Caps lock is not active"
+msgstr "大写锁定未生效"
+
+msgid "Center"
+msgstr "居中"
+
+msgid "Center new windows on screen"
+msgstr "新窗口在屏幕居中"
+
+msgid "Center newly launched windows on the current screen."
+msgstr "在屏幕上居中显示新启动的窗口。"
+
+msgid "Change desktop appearance and behavior"
+msgstr "更改桌面的外观与行为"
+
+msgid "Change the layout of buttons in application titlebars."
+msgstr "更改应用程序标题栏中按钮的布局。"
+
+msgid "Choose a new applet to add to this panel"
+msgstr "选择要添加到此面板的新小程序"
+
+msgid "Choose a new widget to add to the Widgets view"
+msgstr "选择要添加到“小部件”视图的新小部件"
+
+msgid "Choose a plugin"
+msgstr "选择插件"
+
+msgid "Choose how windows receive focus: click to focus; sloppy to focus without raising windows; mouse to focus with raising."
+msgstr "选择窗口获得焦点的方式：单击聚焦；松散聚焦（不提升窗口）；鼠标移入聚焦（并提升窗口）。"
+
+msgid "Click"
+msgstr "单击"
+
+msgid "Click Policy"
+msgstr "单击策略"
+
+msgid "Click Policy determines if we should open items on a single or double click."
+msgstr "单击策略决定是单击还是双击打开项目。"
+
+msgid "Close"
+msgstr "关闭"
+
+msgid "Close all windows"
+msgstr "关闭所有窗口"
+
+msgid "Close window"
+msgstr "关闭窗口"
+
+msgid "Command"
+msgstr "命令"
+
+msgid "Compact Mode"
+msgstr "紧凑模式"
+
+msgid "Confirm applet removal"
+msgstr "确认移除小程序"
+
+msgid "Confirm panel removal"
+msgstr "确认移除面板"
+
+msgid "Confirm widget removal"
+msgstr "确认移除小部件"
+
+msgid "Connected"
+msgstr "已连接"
+
+msgid "Connecting to '%s' failed"
+msgstr "连接“%s”失败"
+
+msgid "Connecting…"
+msgstr "正在连接…"
+
+msgid "Control when this panel should have a solid background"
+msgstr "控制该面板何时使用纯色背景"
+
+msgid "Control whether to allow icons on the desktop."
+msgstr "控制是否允许在桌面上显示图标。"
+
+msgid "Control whether windows and controls use animations"
+msgstr "控制窗口和控件是否使用动画"
+
+msgid "Controller"
+msgstr "手柄"
+
+msgid "Copy"
+msgstr "复制"
+
+msgid "Copy screenshot to the clipboard"
+msgstr "复制截图到剪贴板"
+
+msgid "Create Folder"
+msgstr "新建文件夹"
+
+msgid "Create a new workspace"
+msgstr "新建工作区"
+
+msgid "Create new panel"
+msgstr "新建面板"
+
+msgid "Cursors"
+msgstr "光标"
+
+msgid "Custom Format"
+msgstr "自定义格式"
+
+msgid "Custom Timezone"
+msgstr "自定义时区"
+
+msgid "Cut"
+msgstr "剪切"
+
+msgid "Dark theme"
+msgstr "深色主题"
+
+msgid "Delay in seconds"
+msgstr "延迟（秒）"
+
+msgid "Delete"
+msgstr "删除"
+
+msgid "Description"
+msgstr "描述"
+
+msgid "Desktop"
+msgstr "桌面"
+
+msgid "Desktop Entry"
+msgstr "桌面项"
+
+msgid "Desktop Icons"
+msgstr "桌面图标"
+
+msgid "Details"
+msgstr "详情"
+
+msgid "Device '%s' wants to send a file: %s %s"
+msgstr "设备“%s”想发送文件：%s %s"
+
+msgid "Devices"
+msgstr "设备"
+
+msgid "Disable Night Light mode when windows are fullscreen"
+msgstr "窗口全屏时禁用夜灯模式"
+
+msgid "Disables Night Light mode when a window is fullscreen. Re-enables when leaving fullscreen."
+msgstr "窗口全屏时禁用夜灯模式，退出全屏后恢复。"
+
+msgid "Disconnect"
+msgstr "断开连接"
+
+msgid "Disconnected"
+msgstr "未连接"
+
+msgid "Disconnecting…"
+msgstr "正在断开…"
+
+msgid "Discovering…"
+msgstr "正在搜索…"
+
+msgid "Dismiss"
+msgstr "忽略"
+
+msgid "Display Settings"
+msgstr "显示设置"
+
+msgid "Display workspaces and switch between them."
+msgstr "显示工作区并在其间切换。"
+
+msgid "Do you really want to remove this applet? This action cannot be undone."
+msgstr "确定要移除此小程序吗？此操作无法撤销。"
+
+msgid "Do you really want to remove this panel? This action cannot be undone."
+msgstr "确定要移除此面板吗？此操作无法撤销。"
+
+msgid "Do you really want to remove this widget? This action cannot be undone."
+msgstr "确定要移除此小部件吗？此操作无法撤销。"
+
+msgid "Dock mode"
+msgstr "Dock 模式"
+
+msgid "Documents"
+msgstr "文档"
+
+msgid "Don't ask me again"
+msgstr "不再询问"
+
+msgid "Don't show"
+msgstr "不显示"
+
+msgid "Double"
+msgstr "双击"
+
+msgid "Dynamic"
+msgstr "动态"
+
+msgid "Education"
+msgstr "教育"
+
+msgid "Eject"
+msgstr "弹出"
+
+msgid "Empty Trash"
+msgstr "清空回收站"
+
+msgid "Enable more sections"
+msgstr "启用更多区块"
+
+msgid "Enable notification"
+msgstr "启用通知"
+
+msgid "End"
+msgstr "结束"
+
+msgid "Ensure that your devices are visable and ready for pairing"
+msgstr "请确认设备可见并已进入配对状态"
+
+msgid "Enter the encryption passphrase to unlock this volume"
+msgstr "输入加密口令以解锁此卷"
+
+msgid "Error while ejecting device"
+msgstr "弹出设备时出错"
+
+msgid "Error while unmounting volume"
+msgstr "卸载卷时出错"
+
+msgid "Failed to connect"
+msgstr "连接失败"
+
+msgid "Failed to create the widget instance due to an unknown failure."
+msgstr "因未知错误，创建小部件实例失败。"
+
+msgid "Failed to create the widget instance. The module name must be in reverse-DNS format, such as 'tld.domain.group.WidgetName.so' for C/Vala or 'tld_domain_group_WidgetName' for Python."
+msgstr "创建小部件实例失败。模块名必须采用反向 DNS 格式：C/Vala 为 'tld.domain.group.WidgetName.so'，Python 为 'tld_domain_group_WidgetName'。"
+
+msgid "Failed to create the widget instance. The plugin engine could not find info for this plugin."
+msgstr "创建小部件实例失败。插件引擎找不到该插件的信息。"
+
+msgid "Failed to create the widget instance. The plugin engine failed to load the plugin from the disk."
+msgstr "创建小部件实例失败。插件引擎无法从磁盘加载该插件。"
+
+msgid "Failed to create the widget instance. The plugin supports settings, but does not install a settings schema with the same name."
+msgstr "创建小部件实例失败。该插件支持设置，但未安装同名的设置架构。"
+
+msgid "Failed to disconnect"
+msgstr "断开连接失败"
+
+msgid "Failed to load icon for: %s"
+msgstr "加载图标失败：%s"
+
+msgid "Favorite"
+msgstr "收藏"
+
+msgid "File '%s' from %s not received: %s"
+msgstr "未收到来自 %s 的文件“%s”：%s"
+
+msgid "File '%s' not received from %s"
+msgstr "未收到来自 %s 的文件“%s”"
+
+msgid "File already exists: %s"
+msgstr "文件已存在：%s"
+
+msgid "File currently copying"
+msgstr "文件正在复制"
+
+msgid "File name"
+msgstr "文件名"
+
+msgid "File transfer failed"
+msgstr "文件传输失败"
+
+msgid "File transferred successfully"
+msgstr "文件传输成功"
+
+msgid "Files to send"
+msgstr "待发送文件"
+
+msgid "Folder:"
+msgstr "文件夹："
+
+msgid "Fonts"
+msgstr "字体"
+
+msgid "From"
+msgstr "来自"
+
+msgid "Full"
+msgstr "完全"
+
+msgid "Games"
+msgstr "游戏"
+
+msgid "Graphics"
+msgstr "图形"
+
+msgid "Group:"
+msgstr "组："
+
+msgid "Hibernate"
+msgstr "休眠"
+
+msgid "Hinting"
+msgstr "字形微调"
+
+msgid "Home directory"
+msgstr "主目录"
+
+msgid "ID:"
+msgstr "ID："
+
+msgid "Icon Size"
+msgstr "图标大小"
+
+msgid "Icon Spacing"
+msgstr "图标间距"
+
+msgid "Icons"
+msgstr "图标"
+
+msgid "Image files"
+msgstr "图片文件"
+
+msgid "Indicates which keyboard layout is currently in use."
+msgstr "指示当前使用的键盘布局。"
+
+msgid "Intelligent"
+msgstr "智能"
+
+msgid "Interface"
+msgstr "界面"
+
+msgid "Internet"
+msgstr "互联网"
+
+msgid "Item Size Multiplier"
+msgstr "项目尺寸倍数"
+
+msgid "Keep applet"
+msgstr "保留小程序"
+
+msgid "Keep panel"
+msgstr "保留面板"
+
+msgid "Keyboard"
+msgstr "键盘"
+
+msgid "L_og Out"
+msgstr "注_销"
+
+msgid "Labwc Compositor Theme"
+msgstr "Labwc 合成器主题"
+
+msgid "Large"
+msgstr "大"
+
+msgid "Launch new instance"
+msgstr "启动新实例"
+
+msgid "Launch other applications and provide various utilities to manage windows, show the time, etc."
+msgstr "启动其他应用，并提供管理窗口、显示时间等各类实用工具。"
+
+msgid "Left"
+msgstr "左侧"
+
+msgid "Left Dock"
+msgstr "左侧 Dock"
+
+msgid "Left Panel"
+msgstr "左侧面板"
+
+msgid "Local volumes"
+msgstr "本地卷"
+
+msgid "Lock"
+msgstr "锁定"
+
+msgid "Lock icons"
+msgstr "锁定图标"
+
+msgid "Log out"
+msgstr "注销"
+
+msgid "Logout"
+msgstr "注销"
+
+msgid "Manage your trash from the Budgie panel"
+msgstr "通过 Budgie 面板管理回收站"
+
+msgid "Manual"
+msgstr "手动"
+
+msgid "Massive"
+msgstr "特大"
+
+msgid "Maximize"
+msgstr "最大化"
+
+msgid "Maximize brightness"
+msgstr "最大亮度"
+
+msgid "Media Controls"
+msgstr "媒体控制"
+
+msgid "Medium"
+msgstr "中"
+
+msgid "Menu Icon"
+msgstr "菜单图标"
+
+msgid "Menu Label"
+msgstr "菜单标签"
+
+msgid "Middle click to launch new window"
+msgstr "中键单击启动新窗口"
+
+msgid "Minimize"
+msgstr "最小化"
+
+msgid "Monospace"
+msgstr "等宽"
+
+msgid "Mount and open \"%s\""
+msgstr "挂载并打开“%s”"
+
+msgid "Mount some drives"
+msgstr "挂载一些驱动器"
+
+msgid "Mouse"
+msgstr "鼠标"
+
+msgid "Move %u Items to Trash"
+msgstr "将 %u 个项目移到回收站"
+
+msgid "Move to %s"
+msgstr "移动到 %s"
+
+msgid "Move to Trash"
+msgstr "移到回收站"
+
+msgid "Name:"
+msgstr "名称："
+
+msgid "Network folders"
+msgstr "网络文件夹"
+
+msgid "Never"
+msgstr "从不"
+
+msgid "New Category"
+msgstr "新建分类"
+
+msgid "Newest to oldest"
+msgstr "由新到旧"
+
+msgid "Night Light"
+msgstr "夜灯"
+
+msgid "No apps are currently playing audio."
+msgstr "当前没有应用在播放音频。"
+
+msgid "No apps are playing audio."
+msgstr "没有应用在播放音频。"
+
+msgid "No authors listed"
+msgstr "未列出作者"
+
+msgid "No description"
+msgstr "无描述"
+
+msgid "No description."
+msgstr "无描述。"
+
+msgid "No new notifications"
+msgstr "没有新通知"
+
+msgid "No paired Bluetooth devices found."
+msgstr "未找到已配对的蓝牙设备。"
+
+msgid "No settings available"
+msgstr "无可用设置"
+
+msgid "No unread notifications"
+msgstr "没有未读通知"
+
+msgid "No widgets added."
+msgstr "尚未添加小部件。"
+
+msgid "None"
+msgstr "无"
+
+msgid "Normal"
+msgstr "正常"
+
+msgid "Not able to create new workspaces"
+msgstr "无法创建工作区"
+
+msgid "Nothing to display right now"
+msgstr "暂无可显示内容"
+
+msgid "Nothing to see here"
+msgstr "这里什么也没有"
+
+msgid "Notification Position"
+msgstr "通知位置"
+
+msgid "Notifications"
+msgstr "通知"
+
+msgid "Num Lock is off"
+msgstr "数字锁定已关闭"
+
+msgid "Num Lock is on"
+msgstr "数字锁定已开启"
+
+msgid "Num lock is active"
+msgstr "数字锁定已生效"
+
+msgid "Num lock is not active"
+msgstr "数字锁定未生效"
+
+msgid "Number of virtual desktops"
+msgstr "虚拟桌面数量"
+
+msgid "Number of virtual desktops / workspaces to create automatically on startup."
+msgstr "启动时自动创建的虚拟桌面/工作区数量。"
+
+msgid "Office"
+msgstr "办公"
+
+msgid "Oldest to newest"
+msgstr "由旧到新"
+
+msgid "Only show favorited"
+msgstr "仅显示收藏"
+
+msgid "Open"
+msgstr "打开"
+
+msgid "Open \"%s\""
+msgstr "打开“%s”"
+
+msgid "Open %u Items"
+msgstr "打开 %u 个项目"
+
+msgid "Open Folder"
+msgstr "打开文件夹"
+
+msgid "Open in Terminal"
+msgstr "在终端中打开"
+
+msgid "Open screenshot in default application"
+msgstr "用默认应用打开截图"
+
+msgid "Open the Raven notifications view."
+msgstr "打开 Raven 通知面板。"
+
+msgid "Open the Raven sidebar."
+msgstr "打开 Raven 侧栏。"
+
+msgid "Opens the power dialog."
+msgstr "打开电源对话框。"
+
+msgid "Operation aborted"
+msgstr "操作已中止"
+
+msgid "Optional"
+msgstr "可选"
+
+msgid "Other"
+msgstr "其他"
+
+msgid "Other..."
+msgstr "其他…"
+
+msgid "Override the labwc compositor theme independently from the desktop theme."
+msgstr "独立于桌面主题单独覆盖 labwc 合成器的主题。"
+
+msgid "Panels"
+msgstr "面板"
+
+msgid "Password:"
+msgstr "密码："
+
+msgid "Paste"
+msgstr "粘贴"
+
+msgid "Pause notifications when windows are fullscreen"
+msgstr "窗口全屏时暂停通知"
+
+msgid "Paused - %s"
+msgstr "已暂停 - %s"
+
+msgid "Performance"
+msgstr "性能"
+
+msgid "Performance Mode"
+msgstr "性能模式"
+
+msgid "Phone"
+msgstr "电话"
+
+msgid "Places"
+msgstr "位置"
+
+msgid "Play some music"
+msgstr "播放音乐"
+
+msgid "Play sound when capturing"
+msgstr "截图时播放提示音"
+
+msgid "Playing - %s"
+msgstr "正在播放 - %s"
+
+msgid "Position"
+msgstr "位置"
+
+msgid "Power"
+msgstr "电源"
+
+msgid "Power Off"
+msgstr "关机"
+
+msgid "Power Saver"
+msgstr "省电"
+
+msgid "Power settings"
+msgstr "电源设置"
+
+msgid "Prevent the system and screen from sleeping."
+msgstr "阻止系统和屏幕进入睡眠。"
+
+msgid "Prevents notifications from appearing when a window is fullscreen. Unpauses when leaving fullscreen."
+msgstr "窗口全屏时阻止通知弹出，退出全屏后恢复。"
+
+msgid "Programming"
+msgstr "编程"
+
+msgid "Properties"
+msgstr "属性"
+
+msgid "RAM"
+msgstr "内存"
+
+msgid "Receiving file"
+msgstr "正在接收文件"
+
+msgid "Receiving… %s of %s"
+msgstr "接收中… %s / %s"
+
+msgid "Reject"
+msgstr "拒绝"
+
+msgid "Rejected file"
+msgstr "已拒绝的文件"
+
+msgid "Removable devices"
+msgstr "可移动设备"
+
+msgid "Remove"
+msgstr "移除"
+
+msgid "Remove Panel"
+msgstr "移除面板"
+
+msgid "Remove applet"
+msgstr "移除小程序"
+
+msgid "Remove panel"
+msgstr "移除面板"
+
+msgid "Remove this panel from the screen"
+msgstr "从屏幕移除此面板"
+
+msgid "Rename"
+msgstr "重命名"
+
+msgid "Rename..."
+msgstr "重命名…"
+
+msgid "Require a double-click to launch new window"
+msgstr "需双击才能启动新窗口"
+
+msgid "Required"
+msgstr "必需"
+
+msgid "Restart"
+msgstr "重启"
+
+msgid "Restart device"
+msgstr "重启设备"
+
+msgid "Restrict to Workspace"
+msgstr "限制在工作区内"
+
+msgid "Retry"
+msgstr "重试"
+
+msgid "Right"
+msgstr "右侧"
+
+msgid "Right (standard)"
+msgstr "右侧（标准）"
+
+msgid "Right Dock"
+msgstr "右侧 Dock"
+
+msgid "Right Panel"
+msgstr "右侧面板"
+
+msgid "Roll-over mouse"
+msgstr "鼠标移入"
+
+msgid "Save screenshot to the selected directory"
+msgstr "保存截图到所选目录"
+
+msgid "Saved file from %s to '%s'"
+msgstr "文件已从 %s 保存到“%s”"
+
+msgid "Scale icons with panel size"
+msgstr "图标随面板大小缩放"
+
+msgid "Schedule"
+msgstr "日程"
+
+msgid "Science"
+msgstr "科学"
+
+msgid "Screenshot active window"
+msgstr "截取活动窗口"
+
+msgid "Screenshot entire screen"
+msgstr "截取整个屏幕"
+
+msgid "Screenshot selected area"
+msgstr "截取选定区域"
+
+msgid "Search for and start up applications."
+msgstr "搜索并启动应用程序。"
+
+msgid "Select a Bluetooth device to send files to"
+msgstr "选择要发送文件的蓝牙设备"
+
+msgid "Send"
+msgstr "发送"
+
+msgid "Send Files via Bluetooth"
+msgstr "通过蓝牙发送文件"
+
+msgid "Send file"
+msgstr "发送文件"
+
+msgid "Send files to device…"
+msgstr "向设备发送文件…"
+
+msgid "Sending… %s of %s"
+msgstr "发送中… %s / %s"
+
+msgid "Session"
+msgstr "会话"
+
+msgid "Set Raven position"
+msgstr "设置 Raven 位置"
+
+msgid "Set icon"
+msgstr "设置图标"
+
+msgid "Set menu icon from file"
+msgstr "从文件设置菜单图标"
+
+msgid "Set notification sort order"
+msgstr "设置通知排序方式"
+
+msgid "Set the appearance of window decorations and controls"
+msgstr "设置窗口边框和控件的外观"
+
+msgid "Set the desired size of icons on the desktop."
+msgstr "设置桌面上图标的期望大小。"
+
+msgid "Set the display font used by for documents."
+msgstr "设置文档使用的显示字体。"
+
+msgid "Set the edge of the screen that this panel will stay on"
+msgstr "设置面板停靠的屏幕边缘"
+
+msgid "Set the fixed-width font used by text dominant applications."
+msgstr "设置以文本为主的应用使用的等宽字体。"
+
+msgid "Set the font used in the titlebars of applications."
+msgstr "设置应用标题栏使用的字体。"
+
+msgid "Set the globally used icon theme"
+msgstr "设置全局使用的图标主题"
+
+msgid "Set the globally used mouse cursor theme"
+msgstr "设置全局使用的鼠标光标主题"
+
+msgid "Set the location for notification popups"
+msgstr "设置通知弹窗的位置"
+
+msgid "Set the primary font used by application controls."
+msgstr "设置应用控件使用的主字体。"
+
+msgid "Set the size (width or height, depending on orientation) of this panel"
+msgstr "设置该面板的尺寸（宽度或高度，取决于方向）"
+
+msgid "Set the spacing between applets for this panel"
+msgstr "设置该面板各小程序之间的间距"
+
+msgid "Set the text scaling factor."
+msgstr "设置文本缩放比例。"
+
+msgid "Set the type of antialiasing to use."
+msgstr "设置抗锯齿类型。"
+
+msgid "Set the type of hinting to use."
+msgstr "设置字形微调类型。"
+
+msgid "Set whether notifications are sorted from oldest to newest, or newest to oldest."
+msgstr "设置通知按由旧到新还是由新到旧排序。"
+
+msgid "Set which side of the screen Raven will open on. If set to Automatic, Raven will open where its parent panel is."
+msgstr "设置 Raven 从屏幕哪一侧打开。设为自动时，Raven 将在其所属面板所在位置打开。"
+
+msgid "Settings"
+msgstr "设置"
+
+msgid "Shadow"
+msgstr "阴影"
+
+msgid "Show Day Names"
+msgstr "显示星期名"
+
+msgid "Show Headers"
+msgstr "显示标题栏"
+
+msgid "Show Hidden Files"
+msgstr "显示隐藏文件"
+
+msgid "Show Menu Label"
+msgstr "显示菜单标签"
+
+msgid "Show Pointer"
+msgstr "显示指针"
+
+msgid "Show Swap Usage"
+msgstr "显示交换分区占用"
+
+msgid "Show Week Numbers"
+msgstr "显示周数"
+
+msgid "Show all active mounts on the desktop."
+msgstr "在桌面上显示所有已挂载的设备。"
+
+msgid "Show all windows in tab switcher"
+msgstr "在标签切换器中显示所有窗口"
+
+msgid "Show all windows on click"
+msgstr "单击时显示所有窗口"
+
+msgid "Show battery percentage"
+msgstr "显示电池百分比"
+
+msgid "Show button icons"
+msgstr "显示按钮图标"
+
+msgid "Show button labels"
+msgstr "显示按钮标签"
+
+msgid "Show date"
+msgstr "显示日期"
+
+msgid "Show drives and favorite folders."
+msgstr "显示驱动器和收藏的文件夹。"
+
+msgid "Show label"
+msgstr "显示标签"
+
+msgid "Show network folders"
+msgstr "显示网络文件夹"
+
+msgid "Show on mouseover"
+msgstr "鼠标移入时显示"
+
+msgid "Show places"
+msgstr "显示位置"
+
+msgid "Show removable drives"
+msgstr "显示可移动驱动器"
+
+msgid "Show seconds"
+msgstr "显示秒"
+
+msgid "Show settings items"
+msgstr "显示设置项"
+
+msgid "Show status of lock keys."
+msgstr "显示锁定键状态。"
+
+msgid "Show system status indicators, like sound, battery, and Bluetooth."
+msgstr "显示系统状态指示，如音效、电池和蓝牙。"
+
+msgid "Show window controls"
+msgstr "显示窗口控制按钮"
+
+msgid "Shut_down"
+msgstr "关_机"
+
+msgid "Shutdown"
+msgstr "关机"
+
+msgid "Single"
+msgstr "单击"
+
+msgid "Size"
+msgstr "大小"
+
+msgid "Slight"
+msgstr "轻微"
+
+msgid "Sloppy"
+msgstr "松散"
+
+msgid "Small"
+msgstr "小"
+
+msgid "Sorry, no items found"
+msgstr "抱歉，未找到项目"
+
+msgid "Sort Mode"
+msgstr "排序方式"
+
+msgid "Sort alphabetically"
+msgstr "按字母顺序"
+
+msgid "Sort by date ascending"
+msgstr "按日期升序"
+
+msgid "Sort by date descending"
+msgstr "按日期降序"
+
+msgid "Sort by type"
+msgstr "按类型"
+
+msgid "Sort reverse alphabetically"
+msgstr "按字母逆序"
+
+msgid "Sound & Video"
+msgstr "影音"
+
+msgid "Sound Input"
+msgstr "音频输入"
+
+msgid "Sound Output"
+msgstr "音频输出"
+
+msgid "Spacer size"
+msgstr "间隔器尺寸"
+
+msgid "Spacing"
+msgstr "间距"
+
+msgid "Speaker"
+msgstr "扬声器"
+
+msgid "Standard (grayscale)"
+msgstr "标准（灰度）"
+
+msgid "Start"
+msgstr "开始"
+
+msgid "Style"
+msgstr "样式"
+
+msgid "Stylize regions"
+msgstr "区域风格化"
+
+msgid "Subpixel (for LCD screens)"
+msgstr "次像素（用于 LCD 屏幕）"
+
+msgid "Sunset to Sunrise"
+msgstr "日落到日出"
+
+msgid "Suspend"
+msgstr "挂起"
+
+msgid "Swap"
+msgstr "交换分区"
+
+msgid "System Settings"
+msgstr "系统设置"
+
+msgid "System Tools"
+msgstr "系统工具"
+
+msgid "System time and date settings"
+msgstr "系统时间和日期设置"
+
+msgid "System tray implementing the Freedesktop Status Notifier specification."
+msgstr "实现 Freedesktop Status Notifier 规范的系统托盘。"
+
+msgid "Tablet"
+msgstr "平板"
+
+msgid "Temperature"
+msgstr "温度"
+
+msgid "Text scaling"
+msgstr "文本缩放"
+
+msgid "The file has not been transferred."
+msgstr "文件尚未传输。"
+
+msgid "The password you entered is incorrect"
+msgstr "输入的密码不正确"
+
+msgid "The schema name should be identical to the module name, but with no extension and (in the case of Python) the underscores replaced with periods."
+msgstr "架构名应与模块名相同，但不带扩展名（Python 情况下把下划线换成点）。"
+
+msgid "The transfer was interrupted or declined by %s."
+msgstr "传输被中断或被 %s 拒绝。"
+
+msgid "This system does not support hibernation."
+msgstr "此系统不支持休眠。"
+
+msgid "This widget uses the Mpris API to show actively playing media with metadata and playback controls, with support for audio and video."
+msgstr "该小部件通过 MPRIS API 显示正在播放的媒体及其元数据和播放控制，支持音频与视频。"
+
+msgid "Timer (minutes)"
+msgstr "定时（分钟）"
+
+msgid "Title"
+msgstr "标题"
+
+msgid "To"
+msgstr "发送给"
+
+msgid "Toggle and modify Night Light settings."
+msgstr "切换并修改夜灯设置。"
+
+msgid "Toggle the desktop"
+msgstr "显示/隐藏桌面"
+
+msgid "Top"
+msgstr "顶部"
+
+msgid "Top Dock"
+msgstr "顶部 Dock"
+
+msgid "Top Left"
+msgstr "左上"
+
+msgid "Top Panel"
+msgstr "顶部面板"
+
+msgid "Top Right"
+msgstr "右上"
+
+msgid "Touchpad"
+msgstr "触摸板"
+
+msgid "Transfer rate"
+msgstr "传输速率"
+
+msgid "Transferring '%s' failed"
+msgstr "传输“%s”失败"
+
+msgid "Transparency"
+msgstr "透明度"
+
+msgid "Trash"
+msgstr "回收站"
+
+msgid "Trying to connect to %s…"
+msgstr "正在尝试连接 %s…"
+
+msgid "Turn Bluetooth on or off"
+msgstr "开启或关闭蓝牙"
+
+msgid "Turned off Caffeine Boost"
+msgstr "已关闭防休眠"
+
+msgid "Turned on Caffeine Boost"
+msgstr "已开启防休眠"
+
+msgid "Type your password"
+msgstr "请输入密码"
+
+msgid "UTC"
+msgstr "UTC"
+
+msgid "Unfavorite"
+msgstr "取消收藏"
+
+msgid "Universal Access"
+msgstr "无障碍"
+
+msgid "Unknown"
+msgstr "未知"
+
+msgid "Unknown Album"
+msgstr "未知专辑"
+
+msgid "Unknown Artist"
+msgstr "未知艺术家"
+
+msgid "Unknown Device"
+msgstr "未知设备"
+
+msgid "Unknown Title"
+msgstr "未知标题"
+
+msgid "Unmaximize"
+msgstr "还原"
+
+msgid "Unmount"
+msgstr "卸载"
+
+msgid "Unread Notifications"
+msgstr "未读通知"
+
+msgid "Untitled"
+msgstr "无标题"
+
+msgid "Usage Monitor"
+msgstr "资源监视"
+
+msgid "Use 24 hour time"
+msgstr "使用 24 小时制"
+
+msgid "Use Default Menu Icon"
+msgstr "使用默认菜单图标"
+
+msgid "Use theme"
+msgstr "使用主题"
+
+msgid "User"
+msgstr "用户"
+
+msgid "View Notifications"
+msgstr "查看通知"
+
+msgid "Visit Bluetooth settings to pair a device."
+msgstr "前往蓝牙设置配对设备。"
+
+msgid "Visual separator between applets."
+msgstr "小程序之间的视觉分隔线。"
+
+msgid "Volume is in use by other processes"
+msgstr "音量正被其他进程使用"
+
+msgid "Waiting for acceptance on %s…"
+msgstr "正在等待 %s 接受…"
+
+msgid "When enabled, the built-in theme will override the desktop component styling"
+msgstr "启用后，内置主题将覆盖桌面组件的样式"
+
+msgid "When in dock mode, the panel will use the minimal amount of space possible, freeing up valuable screen estate"
+msgstr "Dock 模式下，面板将占用尽可能少的空间，腾出宝贵的屏幕区域"
+
+msgid "When set, this panel will hide from view to maximize screen estate"
+msgstr "启用后，该面板将隐藏以最大化屏幕区域"
+
+msgid "Widget Settings"
+msgstr "小部件设置"
+
+msgid "Widgets"
+msgstr "小部件"
+
+msgid "Window Titles"
+msgstr "窗口标题"
+
+msgid "Window focus mode"
+msgstr "窗口聚焦方式"
+
+msgid "Windows"
+msgstr "窗口"
+
+msgid "Windows will automatically tile when dragged into the top of the screen or the far corners."
+msgstr "将窗口拖到屏幕顶部或四角时会自动平铺。"
+
+msgid "You can now safely remove"
+msgstr "现在可以安全移除"
+
+msgid "_Cancel"
+msgstr "_取消"
+
+msgid "_Hibernate"
+msgstr "_休眠"
+
+msgid "_Lock"
+msgstr "_锁定"
+
+msgid "_Open"
+msgstr "_打开"
+
+msgid "_Reboot"
+msgstr "_重启"
+
+msgid "_Suspend"
+msgstr "_挂起"
+
+msgid "by %s"
+msgstr "由 %s"
+
+msgid "running"
+msgstr "正在运行"
