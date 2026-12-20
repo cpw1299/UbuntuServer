@@ -34,6 +34,8 @@ param(
     [switch]$SkipSpeedTest,
     [switch]$SkipTracert,
     [switch]$Quick,
+    [double]$PonRxWarnDbm = -25.0,
+    [double]$PonRxCriticalDbm = -27.0,
     [string]$OutDir = $PSScriptRoot
 )
 
@@ -242,9 +244,22 @@ foreach ($a in $upAdapters) {
     Item "网卡[$kind]" ("{0} / {1} / {2}" -f $a.Name, $a.LinkSpeed, $a.InterfaceDescription)
 }
 
-$cfg = Get-NetIPConfiguration -ErrorAction SilentlyContinue | Where-Object {
-    $_.NetAdapter.Status -eq 'Up' -and $_.IPv4Address -and $_.IPv4DefaultGateway
-} | Select-Object -First 1
+$cfg = $null
+# 多网卡/VPN/虚拟网卡环境下，优先选择路由度量值最低的 IPv4 默认路由。
+$defaultRoutes = @(Get-NetRoute -AddressFamily IPv4 -DestinationPrefix '0.0.0.0/0' -ErrorAction SilentlyContinue |
+    Where-Object { $_.State -eq 'Alive' } |
+    Sort-Object @{ Expression = { [int]$_.RouteMetric + [int]$_.InterfaceMetric } })
+foreach ($route in $defaultRoutes) {
+    $candidate = Get-NetIPConfiguration -InterfaceIndex $route.InterfaceIndex -ErrorAction SilentlyContinue |
+        Where-Object { $_.NetAdapter.Status -eq 'Up' -and $_.IPv4Address -and $_.IPv4DefaultGateway } |
+        Select-Object -First 1
+    if ($candidate) { $cfg = $candidate; break }
+}
+if (-not $cfg) {
+    $cfg = Get-NetIPConfiguration -ErrorAction SilentlyContinue | Where-Object {
+        $_.NetAdapter.Status -eq 'Up' -and $_.IPv4Address -and $_.IPv4DefaultGateway
+    } | Select-Object -First 1
+}
 if (-not $cfg) {
     Out-Line '  未找到可用的 IPv4 默认网关连接，请检查网线/Wi-Fi 是否连通。' 'Red'
 }
@@ -260,7 +275,10 @@ Item '系统 DNS' ($(if ($sysDns.Count) { $sysDns -join ', ' } else { '（未配
 $wifi = Get-WifiInfo
 if ($wifi) {
     $sig = if ($wifi['信号']) { $wifi['信号'] } elseif ($wifi['Signal']) { $wifi['Signal'] } else { '' }
-    Item 'Wi-Fi' ("SSID={0}  信号={1}  接收/发送={2}/{3}  信道={4}" -f $wifi['SSID'], $sig, $wifi['接收速率'], $wifi['发送速率'], $wifi['信道'])
+    $rxRate = if ($wifi['接收速率']) { $wifi['接收速率'] } elseif ($wifi['Receive rate']) { $wifi['Receive rate'] } else { '-' }
+    $txRate = if ($wifi['发送速率']) { $wifi['发送速率'] } elseif ($wifi['Transmit rate']) { $wifi['Transmit rate'] } else { '-' }
+    $channel = if ($wifi['信道']) { $wifi['信道'] } elseif ($wifi['Channel']) { $wifi['Channel'] } else { '-' }
+    Item 'Wi-Fi' ("SSID={0}  信号={1}  接收/发送={2}/{3}  信道={4}" -f $wifi['SSID'], $sig, $rxRate, $txRate, $channel)
 }
 else { Item 'Wi-Fi' '未连接无线（有线接入）' }
 
@@ -327,7 +345,7 @@ foreach ($d in $DnsDomains) {
     $byPub = Get-DnsTiming -Name $d -Server '223.5.5.5'
     $dnsRows += [pscustomobject]@{ Domain = $d; Sys = $bySys; Pub = $byPub }
     $c = if (-not $bySys.Ok) { 'Red' } elseif ($bySys.Ms -gt 300) { 'Yellow' } else { 'Green' }
-    Out-Line ("  {0,-20} 系统DNS: {1}" -f $d, $(if ($bySys.Ok) { "$($bySys.Ms) ms" } else { '失败' })) $c
+    Out-Line ("  {0,-20} 系统DNS: {1,-12} 指定223.5.5.5: {2}" -f $d, $(if ($bySys.Ok) { "$($bySys.Ms) ms" } else { '失败' }), $(if ($byPub.Ok) { "$($byPub.Ms) ms" } else { '失败' })) $c
 }
 $sysFail = @($dnsRows | Where-Object { -not $_.Sys.Ok }).Count
 $sysSlow = @($dnsRows | Where-Object { $_.Sys.Ok -and $_.Sys.Ms -gt 300 }).Count
@@ -465,7 +483,8 @@ Out-Line '  光猫页面上请核对这 4 项（浏览器打开 http://192.168.1
 Out-Line '   1) 状态→网络侧信息→IPv4连接信息：在线时长 / WAN IP / 最近一次失败原因' 'Gray'
 Out-Line '      正常：在线时长连续数小时以上；失败原因应为空' 'DarkGray'
 Out-Line '   2) 状态→网络侧信息→PON链路连接信息：光模块输入功率（收光）' 'Gray'
-Out-Line '      正常：-8 ~ -25 dBm；-25~-27 偏差；≤ -28 dBm 必然掉线（灵敏度约 -27）' 'DarkGray'
+Out-Line ("      参考告警线：≤ {0} dBm 关注，≤ {1} dBm 高风险；实际阈值以光模块型号/等级规格书为准" -f $PonRxWarnDbm, $PonRxCriticalDbm) 'DarkGray'
+    Out-Line '      Rx 是光猫接收的下行光功率；单次读数不能证明故障，建议记录趋势并结合 LOS/掉线计数。' 'DarkGray'
 Out-Line '   3) 状态→网络侧信息→统计信息：GEMPORT 计数是否累加（归零=设备重启过）' 'Gray'
 Out-Line '   4) 状态→用户侧信息→LAN接口信息：端口速率是否 1000M 全双工 + 客户端列表' 'Gray'
 
@@ -485,10 +504,17 @@ if ($RouterData) {
         else { Add-Finding 'OK' ("PPPoE 在线时长 {0:N0} 秒，会话稳定" -f $u) '' }
     }
     if ($rx -match '^-?\d+(\.\d+)?$') {
-        $x = [double]$rx
-        if ($x -le -27) { Add-Finding 'BAD' ("收光功率 {0} dBm，低于 GPON 灵敏度" -f $x) '光路衰耗过大：检查入户光纤是否被打死弯/压扁、法兰盘脏污或松动，报到运营商让师傅带光功率计上门' }
-        elseif ($x -le -25) { Add-Finding 'WARN' ("收光功率 {0} dBm 偏低" -f $x) '临界值，夏天/潮湿时容易掉线，建议提前处理' }
-        else { Add-Finding 'OK' ("收光功率 {0} dBm 正常" -f $x) '' }
+        $x = 0.0
+        $parsed = [double]::TryParse($rx, [System.Globalization.NumberStyles]::Float, [System.Globalization.CultureInfo]::InvariantCulture, [ref]$x)
+        if ($parsed) {
+            if ($x -le $PonRxCriticalDbm) {
+                Add-Finding 'WARN' ("收光功率 {0} dBm，达到配置的高风险关注线 {1} dBm" -f $x, $PonRxCriticalDbm) '光功率偏弱，但不等于所有 PON 模块都会掉线。核对光模块型号/等级及厂商接收灵敏度；记录多次读数，并结合 LOS、PON 重注册和丢包判断。建议运营商上门测量光功率及链路损耗。'
+            }
+            elseif ($x -le $PonRxWarnDbm) {
+                Add-Finding 'WARN' ("收光功率 {0} dBm，低于配置的关注线 {1} dBm" -f $x, $PonRxWarnDbm) '光功率偏弱，建议观察趋势并核对设备规格。检查光纤是否过度弯折、受压，连接器是否松动/污染；不要直视光纤端面或自行清洁带光接口。'
+            }
+            else { Add-Finding 'INFO' ("收光功率 {0} dBm，高于当前脚本关注线" -f $x) '仍应以光模块型号/等级规格书和光猫告警状态为准。' }
+        }
     }
     if ($fail) {
         $meaning = switch -Regex ($fail) {
@@ -627,6 +653,17 @@ if ($MonitorSeconds -gt 0 -and $gw) {
     Add-Content -LiteralPath $csvPath -Value ("# 网关丢包 {0}/{1}；公网丢包 {2}/{3}；断流 {4} 次；最长 {5} 秒；IP变化 {6} 次" -f `
             ($gwSent - $gwRecv), $gwSent, ($pubSent - $pubRecv), $pubSent, $dropEvents, $maxBurst, $ipChanges) -Encoding UTF8
     Out-Line ("  监控数据: " + $csvPath) 'DarkCyan'
+
+    # 主报告在监控前生成；将监控阶段新增的诊断结论追加进去，避免报告遗漏最终 Findings。
+    $monitorFindings = @($script:Findings | Where-Object { $_.Text -match '监控|公网 IP 变化' })
+    if ($monitorFindings.Count -gt 0) {
+        Add-Content -LiteralPath $reportPath -Value '' -Encoding UTF8
+        Add-Content -LiteralPath $reportPath -Value '监控阶段补充结论' -Encoding UTF8
+        foreach ($mf in $monitorFindings) {
+            Add-Content -LiteralPath $reportPath -Value ("[{0}] {1}" -f $mf.Level, $mf.Text) -Encoding UTF8
+            if ($mf.Advice) { Add-Content -LiteralPath $reportPath -Value ("建议：{0}" -f $mf.Advice) -Encoding UTF8 }
+        }
+    }
 }
 
 Write-Host ''
